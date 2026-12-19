@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons><addon id="repository.parallelplay" name="Parallel Play Updates" version="1.0.0" provider-name="Parallel Play">
+  <extension point="xbmc.addon.repository" name="Parallel Play Updates">
+    <dir>
+      <info>https://justvibesbol.github.io/pp/addons.xml</info>
+      <checksum>https://justvibesbol.github.io/pp/addons.xml.md5</checksum>
+      <datadir>https://justvibesbol.github.io/pp/</datadir>
+      <hashes>sha256</hashes>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Updates for Parallel Play for Plex</summary>
+    <description lang="en_GB">Open Video add-ons and install Parallel Play for Plex. Keep automatic updates enabled to receive new releases.</description>
+    <platform>all</platform>
+    <assets><icon>icon.png</icon></assets>
+  </extension>
+</addon><addon id="plugin.video.parallelplex" name="Parallel Play for Plex" version="0.2.0" provider-name="PlexManager">
+  <requires><import addon="xbmc.python" version="3.0.0" /></requires>
+  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Your Plex movies in original quality, with adaptive parallel streaming.</summary>
+    <description lang="en_GB">Independent experimental player with a private loopback relay. Requires Plex sign-in and a reachable secure Plex Media Server.</description>
+    <news>Auto adjusts up to 12 connections. Browse posters, resume locally, and check recent playback speeds.</news>
+    <platform>all</platform>
+    <assets><icon>icon.png</icon></assets>
+  </extension>
+</addon></addons>
