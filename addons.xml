@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addons><addon id="repository.parallelplay" name="Parallel Play Updates" version="1.0.0" provider-name="Parallel Play">
+<addons><addon id="repository.parallelplay" name="Parallel Play Updates" version="1.0.1" provider-name="Parallel Play">
   <extension point="xbmc.addon.repository" name="Parallel Play Updates">
     <dir>
-      <info>https://justvibesbol.github.io/pp/addons.xml</info>
-      <checksum>https://justvibesbol.github.io/pp/addons.xml.md5</checksum>
+      <info>https://justvibesbol.github.io/pp/feed/addons.xml</info>
+      <checksum>https://justvibesbol.github.io/pp/feed/addons.xml.md5</checksum>
       <datadir>https://justvibesbol.github.io/pp/</datadir>
       <hashes>sha256</hashes>
     </dir>
