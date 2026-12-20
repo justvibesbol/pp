@@ -14,14 +14,14 @@
     <platform>all</platform>
     <assets><icon>icon.png</icon></assets>
   </extension>
-</addon><addon id="plugin.video.parallelplex" name="Parallel Play for Plex" version="0.8.1" provider-name="PlexManager">
+</addon><addon id="plugin.video.parallelplex" name="Parallel Play for Plex" version="0.8.2" provider-name="PlexManager">
   <requires><import addon="xbmc.python" version="3.0.0" /></requires>
   <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
   <extension point="xbmc.service" library="service.py" />
   <extension point="xbmc.addon.metadata">
     <summary lang="en_GB">Browse your Plex movies in Cinema home. Choose original quality or a lower bitrate.</summary>
     <description lang="en_GB">Independent experimental player with a private loopback relay. Requires Plex sign-in and a reachable secure Plex Media Server.</description>
-    <news>Prepare conversions while Details is open. Turn preparation off in Settings. Faster connection checks, safer seeking, and improved buffering for high-bitrate MKV files. Reports show time from Details and from Play separately.</news>
+    <news>Open directly into Cinema during playback. Select the current movie to return to video. Cancel releases stalled player reads. Startup has a timeout and Auto respects repeat calibration.</news>
     <platform>all</platform>
     <assets><icon>icon.png</icon></assets>
   </extension>
