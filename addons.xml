@@ -14,14 +14,14 @@
     <platform>all</platform>
     <assets><icon>icon.png</icon></assets>
   </extension>
-</addon><addon id="plugin.video.parallelplex" name="Parallel Play for Plex" version="0.6.6" provider-name="PlexManager">
+</addon><addon id="plugin.video.parallelplex" name="Parallel Play for Plex" version="0.6.7" provider-name="PlexManager">
   <requires><import addon="xbmc.python" version="3.0.0" /></requires>
   <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
   <extension point="xbmc.service" library="service.py" />
   <extension point="xbmc.addon.metadata">
     <summary lang="en_GB">Browse your Plex movies in Cinema home. Choose original quality or a lower bitrate.</summary>
     <description lang="en_GB">Independent experimental player with a private loopback relay. Requires Plex sign-in and a reachable secure Plex Media Server.</description>
-    <news>New HEVC presets keep HDR when available at 4K 15 Mbps and 1080p 12 or 8 Mbps. Auto chooses among them at startup. Your saved quality stays the same.</news>
+    <news>Speed tests ask Plex for access in a separate session. If a test fails, Auto uses the last valid result for this server within 24 hours or starts at 1080p 12 Mbps. Connection reports identify these choices.</news>
     <platform>all</platform>
     <assets><icon>icon.png</icon></assets>
   </extension>
