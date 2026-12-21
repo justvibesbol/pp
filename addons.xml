@@ -14,14 +14,14 @@
     <platform>all</platform>
     <assets><icon>icon.png</icon></assets>
   </extension>
-</addon><addon id="plugin.video.parallelplex" name="Parallel Play for Plex" version="0.11.1" provider-name="PlexManager">
+</addon><addon id="plugin.video.parallelplex" name="Parallel Play for Plex" version="0.11.2" provider-name="PlexManager">
   <requires><import addon="xbmc.python" version="3.0.0" /></requires>
   <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
   <extension point="xbmc.service" library="service.py" />
   <extension point="xbmc.addon.metadata">
     <summary lang="en_GB">Browse your Plex movies and TV shows in Cinema home. Choose original quality or a lower bitrate.</summary>
     <description lang="en_GB">Independent experimental player with a private loopback relay. Requires Plex sign-in and a reachable secure Plex Media Server.</description>
-    <news>Combine genre, resolution, HDR or SDR, and watch progress in the library grid. Press Up from the first row for filters, sorting and letter jumps.</news>
+    <news>Fix 4K 15 Mbps playback for 2160p movies with narrower frames, including 4:3 films.</news>
     <platform>all</platform>
     <assets><icon>icon.png</icon></assets>
   </extension>
